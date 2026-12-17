@@ -21,9 +21,11 @@ jobs:
       matrix:
         include:
           - tag: "latest"
-            php: "8.5"
+            php: "8.6"
           - tag: "stable"
-            php: "8.4"
+            php: "8.5"
+          - tag: "8.6"
+            php: "8.6"
           - tag: "8.5"
             php: "8.5"
           - tag: "8.4"
